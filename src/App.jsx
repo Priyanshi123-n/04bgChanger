@@ -1,7 +1,10 @@
 
+<<<<<<< HEAD
 
 
 
+=======
+>>>>>>> 8f9e68cbbd0d299de423d956079f144b52e6f613
 import { useState } from "react";
 
 function App() {
